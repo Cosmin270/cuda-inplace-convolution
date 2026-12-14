@@ -1,0 +1,14 @@
+# Large generated data (regenerate with: conv_inplace gen / seq / cuda)
+date.txt
+output.txt
+output_seq.txt
+
+# Build artifacts
+*.exe
+*.exp
+*.lib
+*.obj
+*.pdb
+
+# Local Claude Code settings
+.claude/settings.local.json
